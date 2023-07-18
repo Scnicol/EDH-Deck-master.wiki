@@ -1,5 +1,5 @@
 # MVP List for EDH-Deck-master _______________________
-EDH-Deck-master is a website for users to create Elder Dragon Highlander (EDH) decks, review others decks they have created and challenge other players to games. They can also decide if they like the deck to order the cards online in a cart from different stores.
+EDH-Deck-master is a website for users to create Elder Dragon Highlander (EDH) decks, review others decks they have created and challenge other players to games. They can also decide if they like a deck and can add it to a wishlist to save for later.
 
 ## 1. New account creation, log in, log out, and guest/demo login button
 
