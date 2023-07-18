@@ -27,15 +27,13 @@ Methods: GET, POST, PUT, DELETE
     * a Deck is not finished unless it has a total of 100 cards
 * Anyone can view/read the deck from a list of everyones decks
 
-## 2. Cart feature
+## 2. Deck Wishlist feature
 
-Methods: GET, POST, PUT, DELETE
+Methods: GET, POST, DELETE
 
-* Only logged in users are allowed to create, update, view/read, or delete their cart
-    * Add the whole deck to the cart
-    * Add individual cards to the cart
-    * Remove individual cards to the cart
-    * Empty the cart 
+* Only logged in users are allowed to create, view/read, or delete their Deck Wishlist
+    * Add a whole deck to their wishlist
+    * Remove individual decks from the wishlist
 
 ## 3. Review feature
 
@@ -46,9 +44,9 @@ Methods: GET, POST, DELETE
 
 ## 4. Challenge feature
 
-Methods: GET, POST, DELETE
+Methods: GET, POST, PUT, DELETE
 
-* Only logged in users are allowed to view/read create and delete their own challenges
+* Only logged in users are allowed to view/read create update and delete their own challenges
      * Users may only challenge other users
 
 Possible Bonuses:
